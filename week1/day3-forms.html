@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Registration</title>
+</head>
+<body>
+  <main>
+    <h1>Course Registration</h1>
+
+    <form action="#" method="post">
+
+      <p>
+        <label for="fullname">Full name</label>
+        <input type="text" id="fullname" name="fullname"
+               required minlength="3" maxlength="40">
+      </p>
+
+      <p>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+      </p>
+
+      <p>
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password"
+               required minlength="8">
+      </p>
+
+      <p>
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age" min="18" max="60">
+      </p>
+
+      <p>
+        <label for="course">Course</label>
+        <select id="course" name="course" required>
+          <option value="">Select a course</option>
+          <option value="safety">Workplace Safety</option>
+          <option value="privacy">Data Privacy</option>
+        </select>
+      </p>
+
+      <fieldset>
+        <legend>Learning mode</legend>
+        <input type="radio" id="online" name="mode" value="online" checked>
+        <label for="online">Online</label>
+        <input type="radio" id="classroom" name="mode" value="classroom">
+        <label for="classroom">Classroom</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Notifications</legend>
+        <input type="checkbox" id="email-n" name="notify" value="email">
+        <label for="email-n">Email</label>
+        <input type="checkbox" id="sms-n" name="notify" value="sms">
+        <label for="sms-n">SMS</label>
+      </fieldset>
+
+      <p>
+        <label for="comments">Comments</label><br>
+        <textarea id="comments" name="comments" rows="3" cols="40"></textarea>
+      </p>
+
+      <p>
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I accept the terms</label>
+      </p>
+
+      <button type="submit">Register</button>
+      <button type="reset">Clear</button>
+    </form>
+  </main>
+</body>
+</html>

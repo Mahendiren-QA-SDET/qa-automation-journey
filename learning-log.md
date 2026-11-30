@@ -61,3 +61,24 @@ Four commands: clone, add, commit, push
 - Built day2-structure.html (learning portal page)
 - Used Chrome DevTools to inspect elements and roles
 
+## Day 3 ##
+
+Forms
+
+'for' attribute value in the label used the 'name' attribute value from the corresponding input box.
+
+Form-Validation manual testing test cases:
+
+1. Click Register with everything empty. Which field does the browser complain about first?
+2. Type ab in Full name. What message appears?
+3. Type abc in Email, then abc@x, then abc@x.com. Which ones are accepted?
+4. Type a 7-character password, then 8.
+5. Try ages 17, 18, 60 and 61 in the Age field.
+6. Click the label text "Online", "Email" and "I accept the terms". Does the control respond? That proves the label link works.
+7. Click the radio buttons. Can you select both Online and Classroom? What about both checkboxes?
+8. Click Clear. What gets reset?
+
+- Learned form structure: form, label, input types, select, textarea, fieldset
+- Learned validation attributes: required, minlength, maxlength, min, max, pattern
+- Built day3-forms.html (registration form) and tested it manually
+- Wrote test case ideas for a feedback form
