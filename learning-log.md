@@ -1,3 +1,4 @@
+## Day-1 ##
 # VSCODE installation
 Go to code.visualstudio.com and download the installer.
 Run it. On the "Select Additional Tasks" screen, tick "Add to PATH" and "Add 'Open with Code' action" for files and folders.
@@ -16,8 +17,10 @@ npm -v
 
 Go to git-scm.com - download 64-bit installer for windows.
 Uncheck the checkbox at the bottom - Only show new options
-Then click NEXT, 
-    1.Choosing the default editor used by Git: pick Visual Studio Code from the dropdown. If it isn't listed, VS Code isn't installed yet, so install it first (from code.visualstudio.com, ticking "Add to PATH" and "Open with Code") and then restart the Git installer.
+Then click NEXT,   
+
+    1.Choosing the default editor used by Git: pick Visual Studio Code from the dropdown. If it isn't listed, VS Code isn't installed yet, so install it first (from code.visualstudio.com, ticking "Add to PATH" and "Open with Code") and then restart the Git installer.  
+
     2.Adjusting the name of the initial branch: choose "Override the default branch name for new repositories" and type main.
     Keep the defaults on every other screen and click Install, then Finish.
 
@@ -37,7 +40,7 @@ git config --list
 Go to github.com and click Sign up
 Pick a proffesional user name, chosen as Mahendiren-QA-SDET
 
-**Create repo**
+**Create repo:**
 Click the + icon (top right), then New repository.
 Fill in:
     Repository name: qa-automation-journey
@@ -49,4 +52,12 @@ Fill in:
 Click Create repository.
 
 Four commands: clone, add, commit, push
+
+
+## Day 2 ##
+
+- Learned the HTML5 skeleton (doctype, html, head, body)
+- Learned semantic tags: header, nav, main, section, article, aside, footer
+- Built day2-structure.html (learning portal page)
+- Used Chrome DevTools to inspect elements and roles
 
